@@ -1,6 +1,6 @@
 ![](https://github.com/gregoiremassot/Projet_Java_1A/blob/master/Screenshots/Screenshot_1.png)
 
-Bonjour et bienvenue sur le dépôt "Projet Java 1A" !
+#Bonjour et bienvenue sur le dépôt "Projet Java 1A" !
 
 ## C'est quoi ?
 
