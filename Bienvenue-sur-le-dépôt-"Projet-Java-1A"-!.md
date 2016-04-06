@@ -1,7 +1,5 @@
 ![](https://github.com/gregoiremassot/Projet_Java_1A/blob/master/Screenshots/Screenshot_1.png)
 
-#Bonjour et bienvenue sur le dépôt "Projet Java 1A" !
-
 ## C'est quoi ?
 
 Il s'agit d'un programme de simulation d'une opération de surveillance d'une carte par un ensemble de robots autonomes. Des intrus sont également présent sur la carte afin de dérober les sources d'argent.
