@@ -12,4 +12,4 @@ Le programme est entièrement codé en Java
 
 ## À quelle occasion ?
 
-Ce travail a été réalisé pendant le cours de _Programmation orientée objet_ à l'École des Mines, entre mai et juin 2014, en binôme avec Chloé Valentin.
+Ce travail a été réalisé pendant le cours de _Programmation orientée objet_ en 1ère année à l'École des Mines, entre mai et juin 2014, en binôme avec Chloé Valentin.
