@@ -1,3 +1,5 @@
+![](https://github.com/gregoiremassot/Projet_Java_1A/blob/master/Screenshots/Screenshot_1.png)
+
 ## What is it ?
 
 This program simulates the monitoring of a map by autonmous robots. They have to catch autonomous intruders coming for robbing the all money in the map.
