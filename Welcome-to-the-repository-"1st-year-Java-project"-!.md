@@ -2,7 +2,7 @@
 
 ## What is it ?
 
-This program simulates the monitoring of a map by autonmous robots. They have to catch autonomous intruders coming for robbing the all money in the map.
+This program simulates the monitoring of a map by autonomous robots. They have to catch autonomous intruders coming for robbing all the money on the map.
 
 Intruders have to take the money and then run away as fast as possible. The robots should catch the robbers before they run away with the money.
 
