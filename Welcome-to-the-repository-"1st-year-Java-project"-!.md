@@ -1,3 +1,4 @@
+# Installation guide : [here](https://www.youtube.com/watch?v=XTi_ClU3Ai8)
 ![](https://github.com/gregoiremassot/Projet_Java_1A/blob/master/Screenshots/Screenshot_1.png)
 
 ## What is it ?
